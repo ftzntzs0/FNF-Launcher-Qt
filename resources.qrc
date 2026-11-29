@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file>assets/no-preview.png</file>
+        <file>assets/app-icon.png</file>
+    </qresource>
+</RCC>

@@ -1,0 +1,5 @@
+/home/user/Projects/FNF-Launcher-Qt/build/CMakeFiles/FNFVsliceLauncher.dir
+/home/user/Projects/FNF-Launcher-Qt/build/CMakeFiles/edit_cache.dir
+/home/user/Projects/FNF-Launcher-Qt/build/CMakeFiles/rebuild_cache.dir
+/home/user/Projects/FNF-Launcher-Qt/build/CMakeFiles/FNFVsliceLauncher_autogen_timestamp_deps.dir
+/home/user/Projects/FNF-Launcher-Qt/build/CMakeFiles/FNFVsliceLauncher_autogen.dir
