@@ -39,3 +39,24 @@ DESTDIR=AppDir cmake --install build
 export QMAKE=$(which qmake6)
 ./linuxdeploy-x86_64.AppImage --appdir AppDir --plugin qt --output appimage
 ```
+
+> Note on Arch Linux: if `kimageformats` is installed, `linuxdeploy-plugin-qt` may fail on optional plugins like `kimg_jxr.so` or `kimg_heif.so`. Skip `--plugin qt` and deploy only the needed Qt6 plugins directly with a custom `AppRun`:
+>
+> ```bash
+> rm -rf AppDir
+> DESTDIR=AppDir cmake --install build
+> mkdir -p AppDir/usr/plugins/{platforms,imageformats,iconengines}
+> cp /usr/lib/qt6/plugins/platforms/{libqxcb.so,libqwayland.so} AppDir/usr/plugins/platforms/
+> cp /usr/lib/qt6/plugins/imageformats/libq*.so AppDir/usr/plugins/imageformats/
+> cp /usr/lib/qt6/plugins/iconengines/libqsvgicon.so AppDir/usr/plugins/iconengines/
+>
+> cat << 'EOF' > AppRun
+> #!/bin/sh
+> HERE="$(dirname "$(readlink -f "$0")")"
+> export QT_PLUGIN_PATH="$HERE/usr/plugins"
+> exec "$HERE/usr/bin/FNFVsliceLauncher" "$@"
+> EOF
+> chmod +x AppRun
+>
+> ./linuxdeploy-x86_64.AppImage --appdir AppDir --custom-apprun=AppRun --deploy-deps-only=AppDir/usr/plugins --output appimage
+> ```

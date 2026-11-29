@@ -1,0 +1,9 @@
+build/
+cmake-build-*/
+AppDir/
+AppRun
+*.AppImage
+*.o
+*.user
+.vscode/
+.idea/
