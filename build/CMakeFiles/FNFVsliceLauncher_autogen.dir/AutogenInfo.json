@@ -479,6 +479,7 @@
 		"/usr/lib/cmake/Qt6Widgets/Qt6WidgetsMacros.cmake",
 		"/usr/lib/cmake/Qt6Widgets/Qt6WidgetsPlugins.cmake",
 		"/usr/lib/cmake/Qt6Widgets/Qt6WidgetsVersionlessAliasTargets.cmake",
+		"/usr/share/cmake/Modules/GNUInstallDirs.cmake",
 		"/home/user/Projects/FNF-Launcher-Qt/resources.qrc"
 	],
 	"CMAKE_SOURCE_DIR" : "/home/user/Projects/FNF-Launcher-Qt",

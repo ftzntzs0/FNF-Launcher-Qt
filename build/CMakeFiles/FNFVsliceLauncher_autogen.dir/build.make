@@ -71,7 +71,7 @@ CMakeFiles/FNFVsliceLauncher_autogen: FNFVsliceLauncher_autogen/timestamp
 FNFVsliceLauncher_autogen/timestamp: /usr/lib/qt6/moc
 FNFVsliceLauncher_autogen/timestamp: CMakeFiles/FNFVsliceLauncher_autogen.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/user/Projects/FNF-Launcher-Qt/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC for target FNFVsliceLauncher"
-	/usr/bin/cmake -E cmake_autogen /home/user/Projects/FNF-Launcher-Qt/build/CMakeFiles/FNFVsliceLauncher_autogen.dir/AutogenInfo.json ""
+	/usr/bin/cmake -E cmake_autogen /home/user/Projects/FNF-Launcher-Qt/build/CMakeFiles/FNFVsliceLauncher_autogen.dir/AutogenInfo.json Release
 	/usr/bin/cmake -E touch /home/user/Projects/FNF-Launcher-Qt/build/FNFVsliceLauncher_autogen/timestamp
 
 CMakeFiles/FNFVsliceLauncher_autogen.dir/codegen:

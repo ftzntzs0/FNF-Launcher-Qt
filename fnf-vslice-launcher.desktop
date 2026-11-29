@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=FNF V-Slice Mod Launcher
+Comment=Isolated mod launcher for Friday Night Funkin' V-Slice
+Exec=FNFVsliceLauncher
+Icon=fnf-vslice-launcher
+Terminal=false
+Categories=Game;Utility;

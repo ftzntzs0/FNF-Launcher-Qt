@@ -23,3 +23,8 @@ qt_add_executable(FNFVsliceLauncher
 )
 
 target_link_libraries(FNFVsliceLauncher PRIVATE Qt6::Widgets)
+
+include(GNUInstallDirs)
+install(TARGETS FNFVsliceLauncher RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR})
+install(FILES fnf-vslice-launcher.desktop DESTINATION ${CMAKE_INSTALL_DATADIR}/applications)
+install(FILES assets/app-icon.png DESTINATION ${CMAKE_INSTALL_DATADIR}/icons/hicolor/256x256/apps RENAME fnf-vslice-launcher.png)

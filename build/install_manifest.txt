@@ -1,0 +1,3 @@
+/usr/bin/FNFVsliceLauncher
+/usr/share/applications/fnf-vslice-launcher.desktop
+/usr/share/icons/hicolor/256x256/apps/fnf-vslice-launcher.png

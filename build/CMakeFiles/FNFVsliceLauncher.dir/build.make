@@ -72,7 +72,7 @@ include CMakeFiles/FNFVsliceLauncher.dir/flags.make
 FNFVsliceLauncher_autogen/timestamp: /usr/lib/qt6/moc
 FNFVsliceLauncher_autogen/timestamp: CMakeFiles/FNFVsliceLauncher.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/user/Projects/FNF-Launcher-Qt/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC for target FNFVsliceLauncher"
-	/usr/bin/cmake -E cmake_autogen /home/user/Projects/FNF-Launcher-Qt/build/CMakeFiles/FNFVsliceLauncher_autogen.dir/AutogenInfo.json ""
+	/usr/bin/cmake -E cmake_autogen /home/user/Projects/FNF-Launcher-Qt/build/CMakeFiles/FNFVsliceLauncher_autogen.dir/AutogenInfo.json Release
 	/usr/bin/cmake -E touch /home/user/Projects/FNF-Launcher-Qt/build/FNFVsliceLauncher_autogen/timestamp
 
 FNFVsliceLauncher_autogen/EWIEGA46WW/qrc_resources.cpp: /home/user/Projects/FNF-Launcher-Qt/resources.qrc
@@ -82,7 +82,7 @@ FNFVsliceLauncher_autogen/EWIEGA46WW/qrc_resources.cpp: /home/user/Projects/FNF-
 FNFVsliceLauncher_autogen/EWIEGA46WW/qrc_resources.cpp: /usr/lib/qt6/rcc
 FNFVsliceLauncher_autogen/EWIEGA46WW/qrc_resources.cpp: /usr/lib/qt6/rcc
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/user/Projects/FNF-Launcher-Qt/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Automatic RCC for resources.qrc"
-	/usr/bin/cmake -E cmake_autorcc /home/user/Projects/FNF-Launcher-Qt/build/CMakeFiles/FNFVsliceLauncher_autogen.dir/AutoRcc_resources_EWIEGA46WW_Info.json 
+	/usr/bin/cmake -E cmake_autorcc /home/user/Projects/FNF-Launcher-Qt/build/CMakeFiles/FNFVsliceLauncher_autogen.dir/AutoRcc_resources_EWIEGA46WW_Info.json Release
 
 CMakeFiles/FNFVsliceLauncher.dir/codegen:
 .PHONY : CMakeFiles/FNFVsliceLauncher.dir/codegen
