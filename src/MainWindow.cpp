@@ -3,6 +3,7 @@
 #include "ModCardWidget.h"
 
 #include <QComboBox>
+#include <QDesktopServices>
 #include <QDir>
 #include <QFileDialog>
 #include <QFileInfo>
@@ -22,6 +23,7 @@
 #include <QSettings>
 #include <QStackedWidget>
 #include <QTimer>
+#include <QUrl>
 #include <QVBoxLayout>
 
 #include <algorithm>
@@ -106,6 +108,10 @@ void MainWindow::setupUi()
     homeTitle->setFont(makeTitleFont(homeTitle));
     headerRow->addWidget(homeTitle);
     headerRow->addStretch();
+
+    auto *openFolderBtn = new QPushButton(QIcon::fromTheme("folder-open"), tr("Open Mods Folder"), homePage);
+    connect(openFolderBtn, &QPushButton::clicked, this, &MainWindow::onOpenModsFolderClicked);
+    headerRow->addWidget(openFolderBtn);
 
     auto *refreshBtn = new QPushButton(QIcon::fromTheme("view-refresh"), tr("Refresh"), homePage);
     connect(refreshBtn, &QPushButton::clicked, this, &MainWindow::onRefreshClicked);
@@ -273,6 +279,16 @@ void MainWindow::onSelectModsFolderClicked()
         settings.setValue("ModsFolderPath", dir);
         m_settingsStatusLabel->setText(tr("Mods folder saved!"));
     }
+}
+
+void MainWindow::onOpenModsFolderClicked()
+{
+    const QString modsDirPath = m_modsFolderEdit->text().trimmed();
+    if (modsDirPath.isEmpty() || !QDir(modsDirPath).exists()) {
+        m_statusLabel->setText(tr("Mods folder not configured or invalid."));
+        return;
+    }
+    QDesktopServices::openUrl(QUrl::fromLocalFile(modsDirPath));
 }
 
 void MainWindow::onRefreshClicked()

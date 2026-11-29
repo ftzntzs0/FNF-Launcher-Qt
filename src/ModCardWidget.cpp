@@ -1,12 +1,49 @@
 #include "ModCardWidget.h"
 
 #include <QFont>
+#include <QFontMetrics>
 #include <QIcon>
 #include <QLabel>
 #include <QPalette>
 #include <QPixmap>
 #include <QPushButton>
+#include <QTextLayout>
 #include <QVBoxLayout>
+
+namespace {
+QString elideMultilineText(const QString &text, const QFont &font, int maxWidth, int maxLines)
+{
+    if (text.isEmpty() || maxWidth <= 0 || maxLines <= 0) {
+        return text;
+    }
+
+    QString normalized = text;
+    normalized.replace('\n', ' ');
+
+    QTextLayout layout(normalized, font);
+    layout.beginLayout();
+
+    QStringList lines;
+    for (int i = 0; i < maxLines; ++i) {
+        QTextLine line = layout.createLine();
+        if (!line.isValid()) {
+            break;
+        }
+        line.setLineWidth(maxWidth);
+
+        if (i == maxLines - 1) {
+            const QString remaining = normalized.mid(line.textStart());
+            const QFontMetrics fm(font);
+            lines.append(fm.elidedText(remaining, Qt::ElideRight, maxWidth));
+        } else {
+            lines.append(normalized.mid(line.textStart(), line.textLength()).trimmed());
+        }
+    }
+    layout.endLayout();
+
+    return lines.join('\n');
+}
+} // namespace
 
 ModCardWidget::ModCardWidget(const ModItem &mod, QWidget *parent)
     : QFrame(parent), m_folderName(mod.folderName)
@@ -45,20 +82,25 @@ ModCardWidget::ModCardWidget(const ModItem &mod, QWidget *parent)
     bodyLayout->setContentsMargins(12, 10, 12, 12);
     bodyLayout->setSpacing(6);
 
-    m_titleLabel = new QLabel(mod.title, bodyWidget);
+    constexpr int textWidth = 252; // 278 - 2*12 margins - 2px safety
+
+    m_titleLabel = new QLabel(bodyWidget);
     QFont titleFont = m_titleLabel->font();
     titleFont.setBold(true);
     titleFont.setPointSize(titleFont.pointSize() + 2);
     m_titleLabel->setFont(titleFont);
-    m_titleLabel->setWordWrap(true);
+    m_titleLabel->setText(elideMultilineText(mod.title, titleFont, textWidth, 2));
+    m_titleLabel->setAlignment(Qt::AlignTop | Qt::AlignLeft);
+    m_titleLabel->setSizePolicy(QSizePolicy::Preferred, QSizePolicy::Fixed);
     m_titleLabel->setToolTip(mod.title);
-    m_titleLabel->setMaximumHeight(42);
     bodyLayout->addWidget(m_titleLabel);
 
-    m_descLabel = new QLabel(mod.description, bodyWidget);
+    m_descLabel = new QLabel(bodyWidget);
     m_descLabel->setForegroundRole(QPalette::PlaceholderText);
-    m_descLabel->setWordWrap(true);
+    m_descLabel->setText(elideMultilineText(mod.description, m_descLabel->font(), textWidth, 2));
     m_descLabel->setAlignment(Qt::AlignTop | Qt::AlignLeft);
+    m_descLabel->setSizePolicy(QSizePolicy::Preferred, QSizePolicy::Expanding);
+    m_descLabel->setMinimumHeight(0);
     m_descLabel->setToolTip(mod.description);
     bodyLayout->addWidget(m_descLabel, 1);
 

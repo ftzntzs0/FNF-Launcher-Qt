@@ -2147,6 +2147,7 @@ CMakeFiles/FNFVsliceLauncher.dir/src/MainWindow.cpp.o: /home/user/Projects/FNF-L
   /usr/include/qt6/QtCore/QSettings \
   /usr/include/qt6/QtCore/QString \
   /usr/include/qt6/QtCore/QTimer \
+  /usr/include/qt6/QtCore/QUrl \
   /usr/include/qt6/QtCore/q17memory.h \
   /usr/include/qt6/QtCore/q20bit.h \
   /usr/include/qt6/QtCore/q20functional.h \
@@ -2304,6 +2305,7 @@ CMakeFiles/FNFVsliceLauncher.dir/src/MainWindow.cpp.o: /home/user/Projects/FNF-L
   /usr/include/qt6/QtCore/qversiontagging.h \
   /usr/include/qt6/QtCore/qxptype_traits.h \
   /usr/include/qt6/QtCore/qyieldcpu.h \
+  /usr/include/qt6/QtGui/QDesktopServices \
   /usr/include/qt6/QtGui/QFont \
   /usr/include/qt6/QtGui/QIcon \
   /usr/include/qt6/QtGui/QPalette \
@@ -2312,6 +2314,7 @@ CMakeFiles/FNFVsliceLauncher.dir/src/MainWindow.cpp.o: /home/user/Projects/FNF-L
   /usr/include/qt6/QtGui/qbrush.h \
   /usr/include/qt6/QtGui/qcolor.h \
   /usr/include/qt6/QtGui/qcursor.h \
+  /usr/include/qt6/QtGui/qdesktopservices.h \
   /usr/include/qt6/QtGui/qfont.h \
   /usr/include/qt6/QtGui/qfontinfo.h \
   /usr/include/qt6/QtGui/qfontmetrics.h \
@@ -2696,6 +2699,11 @@ CMakeFiles/FNFVsliceLauncher.dir/src/ModCardWidget.cpp.o: /home/user/Projects/FN
   /usr/include/math.h \
   /usr/include/pthread.h \
   /usr/include/qt6/QtCore/QDateTime \
+  /usr/include/qt6/QtCore/QList \
+  /usr/include/qt6/QtCore/QObject \
+  /usr/include/qt6/QtCore/QRect \
+  /usr/include/qt6/QtCore/QSize \
+  /usr/include/qt6/QtCore/QSizeF \
   /usr/include/qt6/QtCore/QString \
   /usr/include/qt6/QtCore/q17memory.h \
   /usr/include/qt6/QtCore/q20bit.h \
@@ -2706,6 +2714,7 @@ CMakeFiles/FNFVsliceLauncher.dir/src/ModCardWidget.cpp.o: /home/user/Projects/FN
   /usr/include/qt6/QtCore/q20utility.h \
   /usr/include/qt6/QtCore/q23type_traits.h \
   /usr/include/qt6/QtCore/q23utility.h \
+  /usr/include/qt6/QtCore/qabstracteventdispatcher.h \
   /usr/include/qt6/QtCore/qalgorithms.h \
   /usr/include/qt6/QtCore/qalloc.h \
   /usr/include/qt6/QtCore/qanystringview.h \
@@ -2716,6 +2725,7 @@ CMakeFiles/FNFVsliceLauncher.dir/src/ModCardWidget.cpp.o: /home/user/Projects/FN
   /usr/include/qt6/QtCore/qatomic.h \
   /usr/include/qt6/QtCore/qatomic_cxx11.h \
   /usr/include/qt6/QtCore/qbasicatomic.h \
+  /usr/include/qt6/QtCore/qbasictimer.h \
   /usr/include/qt6/QtCore/qbindingstorage.h \
   /usr/include/qt6/QtCore/qbitarray.h \
   /usr/include/qt6/QtCore/qbytearray.h \
@@ -2735,11 +2745,16 @@ CMakeFiles/FNFVsliceLauncher.dir/src/ModCardWidget.cpp.o: /home/user/Projects/FN
   /usr/include/qt6/QtCore/qcontainerinfo.h \
   /usr/include/qt6/QtCore/qcontainertools_impl.h \
   /usr/include/qt6/QtCore/qcontiguouscache.h \
+  /usr/include/qt6/QtCore/qcoreapplication.h \
+  /usr/include/qt6/QtCore/qcoreapplication_platform.h \
+  /usr/include/qt6/QtCore/qcoreevent.h \
   /usr/include/qt6/QtCore/qdarwinhelpers.h \
   /usr/include/qt6/QtCore/qdatastream.h \
   /usr/include/qt6/QtCore/qdatetime.h \
+  /usr/include/qt6/QtCore/qdeadlinetimer.h \
   /usr/include/qt6/QtCore/qdebug.h \
   /usr/include/qt6/QtCore/qendian.h \
+  /usr/include/qt6/QtCore/qeventloop.h \
   /usr/include/qt6/QtCore/qexceptionhandling.h \
   /usr/include/qt6/QtCore/qflags.h \
   /usr/include/qt6/QtCore/qfloat16.h \
@@ -2768,6 +2783,7 @@ CMakeFiles/FNFVsliceLauncher.dir/src/ModCardWidget.cpp.o: /home/user/Projects/FN
   /usr/include/qt6/QtCore/qmetatype.h \
   /usr/include/qt6/QtCore/qminmax.h \
   /usr/include/qt6/QtCore/qnamespace.h \
+  /usr/include/qt6/QtCore/qnativeinterface.h \
   /usr/include/qt6/QtCore/qnumeric.h \
   /usr/include/qt6/QtCore/qobject.h \
   /usr/include/qt6/QtCore/qobject_impl.h \
@@ -2832,35 +2848,57 @@ CMakeFiles/FNFVsliceLauncher.dir/src/ModCardWidget.cpp.o: /home/user/Projects/FN
   /usr/include/qt6/QtCore/qxptype_traits.h \
   /usr/include/qt6/QtCore/qyieldcpu.h \
   /usr/include/qt6/QtGui/QFont \
+  /usr/include/qt6/QtGui/QFontMetrics \
   /usr/include/qt6/QtGui/QIcon \
   /usr/include/qt6/QtGui/QPalette \
   /usr/include/qt6/QtGui/QPixmap \
+  /usr/include/qt6/QtGui/QTextLayout \
+  /usr/include/qt6/QtGui/QTransform \
   /usr/include/qt6/QtGui/qaction.h \
   /usr/include/qt6/QtGui/qbitmap.h \
   /usr/include/qt6/QtGui/qbrush.h \
   /usr/include/qt6/QtGui/qcolor.h \
   /usr/include/qt6/QtGui/qcursor.h \
+  /usr/include/qt6/QtGui/qevent.h \
+  /usr/include/qt6/QtGui/qeventpoint.h \
   /usr/include/qt6/QtGui/qfont.h \
+  /usr/include/qt6/QtGui/qfontdatabase.h \
   /usr/include/qt6/QtGui/qfontinfo.h \
   /usr/include/qt6/QtGui/qfontmetrics.h \
   /usr/include/qt6/QtGui/qfontvariableaxis.h \
+  /usr/include/qt6/QtGui/qglyphrun.h \
+  /usr/include/qt6/QtGui/qguiapplication.h \
+  /usr/include/qt6/QtGui/qguiapplication_platform.h \
   /usr/include/qt6/QtGui/qicon.h \
   /usr/include/qt6/QtGui/qimage.h \
+  /usr/include/qt6/QtGui/qinputdevice.h \
+  /usr/include/qt6/QtGui/qinputmethod.h \
   /usr/include/qt6/QtGui/qkeysequence.h \
   /usr/include/qt6/QtGui/qpaintdevice.h \
   /usr/include/qt6/QtGui/qpalette.h \
+  /usr/include/qt6/QtGui/qpen.h \
   /usr/include/qt6/QtGui/qpicture.h \
   /usr/include/qt6/QtGui/qpixelformat.h \
   /usr/include/qt6/QtGui/qpixmap.h \
+  /usr/include/qt6/QtGui/qpointingdevice.h \
   /usr/include/qt6/QtGui/qpolygon.h \
+  /usr/include/qt6/QtGui/qrawfont.h \
   /usr/include/qt6/QtGui/qregion.h \
   /usr/include/qt6/QtGui/qrgb.h \
   /usr/include/qt6/QtGui/qrgba64.h \
+  /usr/include/qt6/QtGui/qscreen.h \
+  /usr/include/qt6/QtGui/qscreen_platform.h \
+  /usr/include/qt6/QtGui/qtextcursor.h \
   /usr/include/qt6/QtGui/qtextdocument.h \
+  /usr/include/qt6/QtGui/qtextformat.h \
+  /usr/include/qt6/QtGui/qtextlayout.h \
+  /usr/include/qt6/QtGui/qtextoption.h \
   /usr/include/qt6/QtGui/qtgui-config.h \
   /usr/include/qt6/QtGui/qtguiexports.h \
   /usr/include/qt6/QtGui/qtguiglobal.h \
   /usr/include/qt6/QtGui/qtransform.h \
+  /usr/include/qt6/QtGui/qvector2d.h \
+  /usr/include/qt6/QtGui/qvectornd.h \
   /usr/include/qt6/QtGui/qwindowdefs.h \
   /usr/include/qt6/QtWidgets/QFrame \
   /usr/include/qt6/QtWidgets/QLabel \
@@ -3542,13 +3580,27 @@ CMakeFiles/FNFVsliceLauncher.dir/FNFVsliceLauncher_autogen/mocs_compilation.cpp.
 
 /usr/include/qt6/QtWidgets/QApplication:
 
+/usr/include/qt6/QtGui/qscreen.h:
+
+/usr/include/qt6/QtGui/qrawfont.h:
+
 /usr/include/qt6/QtGui/qinputmethod.h:
+
+/usr/include/qt6/QtGui/qfontdatabase.h:
+
+/usr/include/qt6/QtGui/QTransform:
+
+/usr/include/qt6/QtGui/QTextLayout:
+
+/usr/include/qt6/QtGui/QPixmap:
 
 /usr/include/qt6/QtCore/qcoreapplication_platform.h:
 
 /usr/include/qt6/QtCore/qcoreapplication.h:
 
-/usr/include/qt6/QtGui/QPixmap:
+/usr/include/qt6/QtCore/QSizeF:
+
+/usr/include/qt6/QtCore/QSize:
 
 /usr/include/wctype.h:
 
@@ -3577,6 +3629,8 @@ CMakeFiles/FNFVsliceLauncher.dir/FNFVsliceLauncher_autogen/mocs_compilation.cpp.
 /usr/include/qt6/QtWidgets/QComboBox:
 
 /usr/include/qt6/QtGui/qtextoption.h:
+
+/usr/include/qt6/QtGui/qinputdevice.h:
 
 /usr/include/qt6/QtGui/QPalette:
 
@@ -3700,6 +3754,8 @@ FNFVsliceLauncher_autogen/EWIEGA46WW/qrc_resources.cpp:
 
 /usr/share/cmake/Modules/Platform/Linux-GNU.cmake:
 
+/usr/include/qt6/QtGui/qscreen_platform.h:
+
 /usr/include/c++/16/locale:
 
 /usr/share/cmake/Modules/Linker/GNU.cmake:
@@ -3767,6 +3823,8 @@ FNFVsliceLauncher_autogen/EWIEGA46WW/qrc_resources.cpp:
 /usr/include/qt6/QtCore/qjsondocument.h:
 
 /usr/lib/cmake/Qt6Widgets/Qt6WidgetsConfig.cmake:
+
+/usr/include/qt6/QtGui/qeventpoint.h:
 
 /usr/lib/cmake/Qt6Widgets/Qt6WidgetsAdditionalTargetInfo.cmake:
 
@@ -3843,6 +3901,8 @@ CMakeFiles/FNFVsliceLauncher.dir/src/ModCardWidget.cpp.o:
 /usr/lib/libxcb.so.1:
 
 /usr/include/qt6/QtGui/qtextdocument.h:
+
+/usr/include/qt6/QtGui/QDesktopServices:
 
 /usr/lib/cmake/Qt6Gui/Qt6QWaylandIntegrationPluginAdditionalTargetInfo.cmake:
 
@@ -4012,6 +4072,8 @@ CMakeFiles/FNFVsliceLauncher.dir/src/ModCardWidget.cpp.o:
 
 /usr/lib/cmake/Qt6Gui/Qt6QEvdevTabletPluginTargetsPrecheck.cmake:
 
+/usr/include/qt6/QtCore/QUrl:
+
 /usr/lib/cmake/Qt6Gui/Qt6QEvdevTabletPluginConfig.cmake:
 
 /usr/include/qt6/QtWidgets/qdialog.h:
@@ -4102,6 +4164,8 @@ CMakeFiles/FNFVsliceLauncher.dir/src/ModCardWidget.cpp.o:
 
 /usr/lib/cmake/Qt6Gui/Qt6DrmEglServerBufferPluginConfig.cmake:
 
+/usr/include/qt6/QtGui/qglyphrun.h:
+
 /usr/lib/cmake/Qt6Gui/Qt6QEvdevTabletPluginTargets-relwithdebinfo.cmake:
 
 /usr/lib/cmake/Qt6Gui/Qt6DmaBufServerBufferPluginTargets.cmake:
@@ -4191,6 +4255,8 @@ CMakeFiles/FNFVsliceLauncher.dir/src/ModCardWidget.cpp.o:
 /usr/include/bits/types/struct_timeval.h:
 
 /usr/include/c++/16/bits/stl_algo.h:
+
+/usr/include/qt6/QtGui/qpointingdevice.h:
 
 /usr/include/c++/16/new:
 
@@ -4632,6 +4698,10 @@ CMakeFiles/4.5.1/CMakeCXXCompiler.cmake:
 
 /usr/lib/cmake/Qt6/QtPublicExternalProjectHelpers.cmake:
 
+/usr/include/qt6/QtGui/qtextlayout.h:
+
+/usr/include/qt6/QtGui/qevent.h:
+
 /usr/include/bits/floatn-common.h:
 
 /usr/include/qt6/QtWidgets/qtabwidget.h:
@@ -4792,7 +4862,11 @@ CMakeFiles/FNFVsliceLauncher.dir/src/main.cpp.o:
 
 /usr/include/qt6/QtCore/qtaggedpointer.h:
 
+/usr/include/qt6/QtGui/qvectornd.h:
+
 /usr/include/bits/types/__locale_t.h:
+
+/usr/include/qt6/QtGui/qvector2d.h:
 
 /usr/include/bits/types/__fpos_t.h:
 
@@ -5031,6 +5105,8 @@ CMakeFiles/FNFVsliceLauncher.dir/src/main.cpp.o:
 /usr/include/stdc-predef.h:
 
 /usr/include/errno.h:
+
+/usr/include/qt6/QtGui/QFontMetrics:
 
 /usr/include/gnu/stubs-64.h:
 
@@ -5546,6 +5622,8 @@ CMakeFiles/FNFVsliceLauncher.dir/FNFVsliceLauncher_autogen/EWIEGA46WW/qrc_resour
 
 /usr/lib/cmake/Qt6CoreTools/Qt6CoreToolsTargets-relwithdebinfo.cmake:
 
+/usr/include/qt6/QtGui/qdesktopservices.h:
+
 /home/user/Projects/FNF-Launcher-Qt/src/MainWindow.cpp:
 
 /usr/lib/cmake/Qt6/QtPublicSbomCycloneDXHelpers.cmake:
@@ -5597,6 +5675,8 @@ CMakeFiles/FNFVsliceLauncher.dir/FNFVsliceLauncher_autogen/EWIEGA46WW/qrc_resour
 /usr/include/qt6/QtCore/qabstractitemmodel.h:
 
 /usr/lib/cmake/Qt6CoreTools/Qt6CoreToolsConfigVersion.cmake:
+
+/usr/include/qt6/QtCore/QObject:
 
 /usr/lib/cmake/Qt6CoreTools/Qt6CoreToolsDependencies.cmake:
 

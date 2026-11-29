@@ -29,6 +29,7 @@ private slots:
     void onNavigationChanged(int pageIndex);
     void onSelectExeClicked();
     void onSelectModsFolderClicked();
+    void onOpenModsFolderClicked();
     void onRefreshClicked();
     void onSortOrSearchChanged();
     void onLaunchModRequested(const QString &folderName);
