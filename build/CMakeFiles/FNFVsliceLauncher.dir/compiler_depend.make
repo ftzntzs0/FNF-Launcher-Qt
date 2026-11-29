@@ -2215,6 +2215,7 @@ CMakeFiles/FNFVsliceLauncher.dir/src/MainWindow.cpp.o: /home/user/Projects/FNF-L
   /usr/include/qt6/QtCore/qhashfunctions.h \
   /usr/include/qt6/QtCore/qiodevice.h \
   /usr/include/qt6/QtCore/qiodevicebase.h \
+  /usr/include/qt6/QtCore/qitemselectionmodel.h \
   /usr/include/qt6/QtCore/qiterable.h \
   /usr/include/qt6/QtCore/qiterator.h \
   /usr/include/qt6/QtCore/qjsondocument.h \
@@ -2303,7 +2304,9 @@ CMakeFiles/FNFVsliceLauncher.dir/src/MainWindow.cpp.o: /home/user/Projects/FNF-L
   /usr/include/qt6/QtCore/qversiontagging.h \
   /usr/include/qt6/QtCore/qxptype_traits.h \
   /usr/include/qt6/QtCore/qyieldcpu.h \
+  /usr/include/qt6/QtGui/QFont \
   /usr/include/qt6/QtGui/QIcon \
+  /usr/include/qt6/QtGui/QPalette \
   /usr/include/qt6/QtGui/qaction.h \
   /usr/include/qt6/QtGui/qbitmap.h \
   /usr/include/qt6/QtGui/qbrush.h \
@@ -2336,7 +2339,6 @@ CMakeFiles/FNFVsliceLauncher.dir/src/MainWindow.cpp.o: /home/user/Projects/FNF-L
   /usr/include/qt6/QtGui/qtransform.h \
   /usr/include/qt6/QtGui/qvalidator.h \
   /usr/include/qt6/QtGui/qwindowdefs.h \
-  /usr/include/qt6/QtWidgets/QButtonGroup \
   /usr/include/qt6/QtWidgets/QComboBox \
   /usr/include/qt6/QtWidgets/QFileDialog \
   /usr/include/qt6/QtWidgets/QFrame \
@@ -2344,6 +2346,7 @@ CMakeFiles/FNFVsliceLauncher.dir/src/MainWindow.cpp.o: /home/user/Projects/FNF-L
   /usr/include/qt6/QtWidgets/QLabel \
   /usr/include/qt6/QtWidgets/QLayout \
   /usr/include/qt6/QtWidgets/QLineEdit \
+  /usr/include/qt6/QtWidgets/QListWidget \
   /usr/include/qt6/QtWidgets/QMainWindow \
   /usr/include/qt6/QtWidgets/QPushButton \
   /usr/include/qt6/QtWidgets/QScrollArea \
@@ -2352,11 +2355,11 @@ CMakeFiles/FNFVsliceLauncher.dir/src/MainWindow.cpp.o: /home/user/Projects/FNF-L
   /usr/include/qt6/QtWidgets/QVBoxLayout \
   /usr/include/qt6/QtWidgets/qabstractbutton.h \
   /usr/include/qt6/QtWidgets/qabstractitemdelegate.h \
+  /usr/include/qt6/QtWidgets/qabstractitemview.h \
   /usr/include/qt6/QtWidgets/qabstractscrollarea.h \
   /usr/include/qt6/QtWidgets/qabstractslider.h \
   /usr/include/qt6/QtWidgets/qabstractspinbox.h \
   /usr/include/qt6/QtWidgets/qboxlayout.h \
-  /usr/include/qt6/QtWidgets/qbuttongroup.h \
   /usr/include/qt6/QtWidgets/qcombobox.h \
   /usr/include/qt6/QtWidgets/qdialog.h \
   /usr/include/qt6/QtWidgets/qfiledialog.h \
@@ -2366,6 +2369,8 @@ CMakeFiles/FNFVsliceLauncher.dir/src/MainWindow.cpp.o: /home/user/Projects/FNF-L
   /usr/include/qt6/QtWidgets/qlayout.h \
   /usr/include/qt6/QtWidgets/qlayoutitem.h \
   /usr/include/qt6/QtWidgets/qlineedit.h \
+  /usr/include/qt6/QtWidgets/qlistview.h \
+  /usr/include/qt6/QtWidgets/qlistwidget.h \
   /usr/include/qt6/QtWidgets/qmainwindow.h \
   /usr/include/qt6/QtWidgets/qpushbutton.h \
   /usr/include/qt6/QtWidgets/qrubberband.h \
@@ -2826,6 +2831,9 @@ CMakeFiles/FNFVsliceLauncher.dir/src/ModCardWidget.cpp.o: /home/user/Projects/FN
   /usr/include/qt6/QtCore/qversiontagging.h \
   /usr/include/qt6/QtCore/qxptype_traits.h \
   /usr/include/qt6/QtCore/qyieldcpu.h \
+  /usr/include/qt6/QtGui/QFont \
+  /usr/include/qt6/QtGui/QIcon \
+  /usr/include/qt6/QtGui/QPalette \
   /usr/include/qt6/QtGui/QPixmap \
   /usr/include/qt6/QtGui/qaction.h \
   /usr/include/qt6/QtGui/qbitmap.h \
@@ -3554,11 +3562,11 @@ CMakeFiles/FNFVsliceLauncher.dir/FNFVsliceLauncher_autogen/mocs_compilation.cpp.
 
 /usr/include/qt6/QtWidgets/qcombobox.h:
 
-/usr/include/qt6/QtWidgets/qbuttongroup.h:
-
 /usr/include/qt6/QtWidgets/qabstractspinbox.h:
 
 /usr/include/qt6/QtWidgets/qabstractscrollarea.h:
+
+/usr/include/qt6/QtWidgets/qabstractitemview.h:
 
 /usr/include/qt6/QtWidgets/QScrollArea:
 
@@ -3568,9 +3576,9 @@ CMakeFiles/FNFVsliceLauncher.dir/FNFVsliceLauncher_autogen/mocs_compilation.cpp.
 
 /usr/include/qt6/QtWidgets/QComboBox:
 
-/usr/include/qt6/QtWidgets/QButtonGroup:
-
 /usr/include/qt6/QtGui/qtextoption.h:
+
+/usr/include/qt6/QtGui/QPalette:
 
 /usr/include/qt6/QtGui/QIcon:
 
@@ -3591,6 +3599,8 @@ CMakeFiles/FNFVsliceLauncher.dir/FNFVsliceLauncher_autogen/mocs_compilation.cpp.
 /usr/include/qt6/QtWidgets/QStackedWidget:
 
 /usr/include/qt6/QtCore/qjsonparseerror.h:
+
+/usr/include/qt6/QtCore/qitemselectionmodel.h:
 
 /usr/include/qt6/QtCore/qiodevice.h:
 
@@ -3702,6 +3712,8 @@ FNFVsliceLauncher_autogen/EWIEGA46WW/qrc_resources.cpp:
 
 /usr/share/cmake/Modules/Internal/CMakeCommonLinkerInformation.cmake:
 
+/usr/include/qt6/QtWidgets/qlistwidget.h:
+
 /usr/include/qt6/QtCore/qtmochelpers.h:
 
 /usr/share/cmake/Modules/Internal/CMakeCXXLinkerInformation.cmake:
@@ -3797,6 +3809,8 @@ FNFVsliceLauncher_autogen/EWIEGA46WW/qrc_resources.cpp:
 /usr/lib/cmake/Qt6Gui/Qt6QXcbIntegrationPluginTargets.cmake:
 
 /usr/lib/cmake/Qt6Gui/Qt6QXcbIntegrationPluginTargets-relwithdebinfo.cmake:
+
+/usr/include/qt6/QtWidgets/QListWidget:
 
 /usr/include/c++/16/istream:
 
@@ -4101,6 +4115,8 @@ CMakeFiles/FNFVsliceLauncher.dir/src/ModCardWidget.cpp.o:
 /usr/lib/cmake/Qt6Gui/Qt6QXcbEglIntegrationPluginTargets-relwithdebinfo.cmake:
 
 /usr/lib/cmake/Qt6DBusTools/Qt6DBusToolsTargets-relwithdebinfo.cmake:
+
+/usr/include/qt6/QtGui/QFont:
 
 /usr/lib/cmake/Qt6DBusTools/Qt6DBusToolsDependencies.cmake:
 
@@ -4449,6 +4465,8 @@ FNFVsliceLauncher_autogen/UVLADIE3JM/moc_MainWindow.cpp:
 /usr/include/c++/16/ext/atomicity.h:
 
 /usr/include/qt6/QtCore/qyieldcpu.h:
+
+/usr/include/qt6/QtWidgets/qlistview.h:
 
 /usr/include/c++/16/bits/shared_ptr_atomic.h:
 

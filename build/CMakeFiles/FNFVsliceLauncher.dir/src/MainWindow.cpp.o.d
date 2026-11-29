@@ -345,8 +345,6 @@ CMakeFiles/FNFVsliceLauncher.dir/src/MainWindow.cpp.o: \
  /usr/include/qt6/QtWidgets/QStyle /usr/include/qt6/QtWidgets/qstyle.h \
  /home/user/Projects/FNF-Launcher-Qt/src/ModCardWidget.h \
  /usr/include/qt6/QtWidgets/QFrame /usr/include/qt6/QtWidgets/qframe.h \
- /usr/include/qt6/QtWidgets/QButtonGroup \
- /usr/include/qt6/QtWidgets/qbuttongroup.h \
  /usr/include/qt6/QtWidgets/QComboBox \
  /usr/include/qt6/QtWidgets/qcombobox.h \
  /usr/include/qt6/QtWidgets/qabstractitemdelegate.h \
@@ -391,8 +389,8 @@ CMakeFiles/FNFVsliceLauncher.dir/src/MainWindow.cpp.o: \
  /usr/include/qt6/QtWidgets/QFileDialog \
  /usr/include/qt6/QtWidgets/qfiledialog.h /usr/include/qt6/QtCore/qurl.h \
  /usr/include/qt6/QtWidgets/qdialog.h /usr/include/qt6/QtCore/QFileInfo \
- /usr/include/qt6/QtWidgets/QHBoxLayout /usr/include/qt6/QtGui/QIcon \
- /usr/include/qt6/QtCore/QJsonDocument \
+ /usr/include/qt6/QtGui/QFont /usr/include/qt6/QtWidgets/QHBoxLayout \
+ /usr/include/qt6/QtGui/QIcon /usr/include/qt6/QtCore/QJsonDocument \
  /usr/include/qt6/QtCore/qjsondocument.h \
  /usr/include/qt6/QtCore/qjsonparseerror.h \
  /usr/include/qt6/QtCore/QJsonObject \
@@ -406,14 +404,20 @@ CMakeFiles/FNFVsliceLauncher.dir/src/MainWindow.cpp.o: \
  /usr/include/qt6/QtWidgets/qlineedit.h \
  /usr/include/qt6/QtGui/qtextcursor.h \
  /usr/include/qt6/QtGui/qtextformat.h /usr/include/qt6/QtGui/qpen.h \
- /usr/include/qt6/QtGui/qtextoption.h /usr/include/qt6/QtCore/QProcess \
+ /usr/include/qt6/QtGui/qtextoption.h \
+ /usr/include/qt6/QtWidgets/QListWidget \
+ /usr/include/qt6/QtWidgets/qlistwidget.h \
+ /usr/include/qt6/QtWidgets/qlistview.h \
+ /usr/include/qt6/QtWidgets/qabstractitemview.h \
+ /usr/include/qt6/QtWidgets/qabstractscrollarea.h \
+ /usr/include/qt6/QtCore/qitemselectionmodel.h \
+ /usr/include/qt6/QtGui/QPalette /usr/include/qt6/QtCore/QProcess \
  /usr/include/qt6/QtCore/qprocess.h \
  /usr/include/qt6/QtWidgets/QPushButton \
  /usr/include/qt6/QtWidgets/qpushbutton.h \
  /usr/include/qt6/QtWidgets/qabstractbutton.h \
  /usr/include/qt6/QtWidgets/QScrollArea \
  /usr/include/qt6/QtWidgets/qscrollarea.h \
- /usr/include/qt6/QtWidgets/qabstractscrollarea.h \
  /usr/include/qt6/QtCore/QSettings /usr/include/qt6/QtCore/qsettings.h \
  /usr/include/qt6/QtWidgets/QStackedWidget \
  /usr/include/qt6/QtWidgets/qstackedwidget.h \
