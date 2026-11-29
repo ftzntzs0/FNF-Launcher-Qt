@@ -1,9 +1,0 @@
-/home/user/Projects/FNF-Launcher-Qt/build/CMakeFiles/FNFVsliceLauncher.dir
-/home/user/Projects/FNF-Launcher-Qt/build/CMakeFiles/edit_cache.dir
-/home/user/Projects/FNF-Launcher-Qt/build/CMakeFiles/rebuild_cache.dir
-/home/user/Projects/FNF-Launcher-Qt/build/CMakeFiles/list_install_components.dir
-/home/user/Projects/FNF-Launcher-Qt/build/CMakeFiles/install.dir
-/home/user/Projects/FNF-Launcher-Qt/build/CMakeFiles/install/local.dir
-/home/user/Projects/FNF-Launcher-Qt/build/CMakeFiles/install/strip.dir
-/home/user/Projects/FNF-Launcher-Qt/build/CMakeFiles/FNFVsliceLauncher_autogen_timestamp_deps.dir
-/home/user/Projects/FNF-Launcher-Qt/build/CMakeFiles/FNFVsliceLauncher_autogen.dir
